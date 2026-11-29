@@ -16,7 +16,28 @@ Company), Phurtsham's *Ratnāvalī* (Lhasa: Tibetan Classics Publishing House) a
 Together these are the complete set of critical editions of the works of Nāgārjuna that survive in Sanskrit.
 
 Only the Sanskrit is given. The Tibetan and Chinese texts, translations, introductions, notes and apparatus are not
-reproduced. Please cite the printed editions. The text was taken from Markdown conversions of the books and is
-marked `plain: true` (show as printed).
+reproduced. Please cite the printed editions. The text was taken from Markdown conversions of the books.
 
 [comparison/mmk-ye-2011-vs-other-texts.md](comparison/mmk-ye-2011-vs-other-texts.md) compares Ye's *Mūlamadhyamakakārikā* verse by verse with the GRETIL, DSBC and BDRC texts.
+
+## Markdown layout
+
+The files are written to be read as they stand, in the same way in every MEOBTIS source repository:
+
+- A title, headings for chapters and sections, one paragraph per line, and one verse line per line with a blank line
+  between stanzas.
+- Section and verse numbers are kept. Line numbers, printed page numbers and manuscript folio numbers are left out;
+  cite from the printed edition or the source.
+- Words divided at a line end are joined.
+- Ordinary Markdown: signs in the text that Markdown would read as markup are escaped with a backslash.
+
+## Conversion
+
+    python3 scripts/format_texts.py
+
+It needs Python 3 and no other package; `scripts/readable.py` holds the rules shared by the MEOBTIS source
+repositories and `scripts/layout.py` the steps shared by this script and its siblings. The script converts the files that are still in the as-printed layout (front matter `plain: true`) and
+leaves the others as they are, so a second run changes nothing. Verse keeps its lines; the manuscript folio and line
+references, and the line-break sign ▾ of the *Yuktiṣaṣṭikāvṛtti* fragments, are removed. The comparison in
+`comparison/` is not touched. To run it again after changing a rule, restore the as-printed files first
+(`git checkout acfb7f5 -- texts`).
