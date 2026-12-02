@@ -27,8 +27,12 @@ STAR = "\ue008"  # a literal asterisk while markup is being read
 UNDER = "\ue009"
 DOUBLE_UNDER = "\ue00a"
 NOTE = "\ue010"  # NOTE + number + NOTE: a footnote reference
+CONT = "\ue00b"  # at the end of a line: the next line continues it (a page comment stood between)
 MARKS = "".join(OPEN.values()) + "".join(SHUT.values())
-MARK_RE = re.compile(f"[{MARKS}]|{NOTE}\\d+{NOTE}")
+MARK_RE = re.compile(f"[{MARKS}{CONT}]|{NOTE}\\d+{NOTE}")
+# Pairs (last word of a line, first word of the next) that are one word divided at the line end without
+# a hyphen, as listed in data/joins.tsv; a script sets this for the file it is converting.
+GLUED: set = set()
 
 
 def plain(text: str) -> str:
@@ -182,6 +186,8 @@ def render(text: str) -> str:
             notes.setdefault(len(chars), []).append(piece.strip(NOTE))
             continue
         for char in piece:
+            if char == CONT:
+                continue
             if char in opens:
                 active.add(opens[char])
             elif char in shuts:
@@ -319,7 +325,7 @@ def delete(line: str, pattern, log: Log, rule: str) -> str:
         if found:
             i = found.end()
             continue
-        if line[i] not in MARKS:
+        if line[i] not in MARKS + CONT:
             index.append(i)
         i += 1
     text = "".join(line[i] for i in index)
@@ -361,6 +367,18 @@ def join_two(left: str, right: str, log: Log, compound=False, count=True) -> str
     if not plain(right).strip():
         return left + right
     a, b = plain(left).rstrip(), plain(right).lstrip()
+    if GLUED and (a.split()[-1], b.split()[0]) in GLUED:
+        log.counts["words joined across a line end"] += 1
+        log.add("words joined across a line end", f"{a.split()[-1]} | {b.split()[0]}")
+        return left.rstrip().rstrip(CONT) + right.lstrip()
+    # "(xx-) y": the editor's bracket closes after the line-end hyphen
+    closed = re.search(rf"(?:{LETTER})-([\]\)}}>]+)$", a)
+    if closed and not compound and (b[0] in OPENERS or (closed[1][0] in ")]" and re.match(LETTER, b[0]))):
+        cut = left.rstrip()
+        at = cut.rfind("-")
+        log.counts["words joined at a line-end hyphen"] += 1
+        log.remove("line-end hyphen", "-")
+        return cut[:at] + cut[at + 1:] + right.lstrip()
     divided = len(a) > 1 and a.endswith("-") and (re.match(LETTER, a[-2]) or a[-2] in CLOSERS)
     # a sandhi consonant written between hyphens (-m-) may begin the next line
     compound = compound or (divided and bool(re.match(r"[^\W\d_aāiīuūeo]-", b)))
@@ -377,7 +395,7 @@ def join_two(left: str, right: str, log: Log, compound=False, count=True) -> str
         return cut + right.lstrip()
     if count:
         log.counts["lines joined with a space"] += 1
-    return left.rstrip() + " " + right.lstrip()
+    return left.rstrip().rstrip(CONT) + " " + right.lstrip()
 
 
 def join(lines: list[str], log: Log, compound=False, count=True) -> str:
@@ -388,7 +406,7 @@ def join(lines: list[str], log: Log, compound=False, count=True) -> str:
 
 
 def ends_divided(line: str) -> bool:
-    return bool(re.search(r"([^\W\d_]|[ऀ-ॣ\]\)>])-$", plain(line).rstrip()))
+    return bool(re.search(r"([^\W\d_]|[ऀ-ॣ\]\)>])-[\]\)}>]*$", plain(line).rstrip()))
 
 
 def paragraphs(text: str) -> list[str]:

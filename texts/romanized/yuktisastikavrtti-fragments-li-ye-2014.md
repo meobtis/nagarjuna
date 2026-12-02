@@ -44,8 +44,6 @@ na ca kevalam āryā eva pariniṣṭhitakāryā evaṃ paśyanti | api khalv ā
 **kadalīgarbhaniḥsāraṃ gandharvanagaropamam |**  
 **saṃmohanagaraṃ ghoraṃ jagan māyêva dṛśyate || (27)**
 
-zhes bya ba smos so ||
-
 pratiṣṭhanty asminn iti pratiṣṭhâdhāraḥ | avasthānahetuḥ pṛthivîva sasyānāṃ ‹|› nâsya pratiṣṭhâstîty **apratiṣṭham** | ālambata ity ālambaṃ ‹|› daṇḍa ivôtthātum aśaktānām apy utthito | nâsyâlambanam astîti ‹|› mūlaṃ pradhānaṃ kāraṇaṃ | tac côtpādasthitivṛddhihetus tatprabhāvānām | tadyathā vṛkṣāṇāṃ mūlāni ‹|› nirgata‹ṃ› mūlam asyêti **nirmūlaṃ** ‹|› sthityabhāvād **anavasthitaṃ** | anena câśrayālambanotpattikāraṇasthityabhāvena jagato ’siddhim evôdbhāvayati | etad dhi bhāvānāṃ siddhikāraṇaṃ | tat tu nâsti jagata ity ato _mithyā_ jagat |
 
 tatrâśrayaḥ ṣaḍāyatanaṃ | ālambanaṃ sarvadharmā yathāsambhavaṃ | mūlaṃ hetupratyayo bījadharmayogena ‹|› tiṣṭhaty anayêti sthitis tayôtpannasyâvasthānāt ‹|› sarveṣāṃ ca pratītyasamutpannatvāt svabhāvenâsattvaṃ | uktaṃ hi pūrvvam |
@@ -55,12 +53,6 @@ tat tat prāpya yad utpannaṃ nôtpannaṃ tat svabhāva‹ta› (19ab) iti |
 tad evaṃ pratiṣṭhādirahitasya jagato na yuktaṃ vidyamānatvaṃ | tad yady evaṃ jagan nâsti | kathaṃ tarhy asya svarūpaṃ citrākāram upalabhyate | naîva hy āryā vicitrākāraṃ jagad upalabhante | śūnyataikarasam eva hi jagat teṣāṃ ‹|› na ca śūnyatāyāṃ vaicitryam asti ||
 
 tasmād avidyānidrāviparyastā bālā avyutthitasvapnāvasthā ivaîtad vicitram upalabhanta iti pratipādayann āha |
-
-de dang de brten gang byung ba ||
-
-rang gi dngos por de ma skyes || (19ab)
-
-de bas na byis pa ma rig pa’i gnyid kyis log pa phyin ci log tu gyur pa dag ni ma sad de rmi lam rmi ba bzhin du sna tshogs su dmigs par bstan pa’i phyir |
 
 **avidyābījasambhūtam** (26c) iti |
 
@@ -79,11 +71,7 @@ yathā gandharvanagaraṃ sadbhūtanagarākāraṃ khyāti na ca sadbhūtaṃ na
 
 **ma rig rgyu las shin tu byung ||** (26c)
 
-**chu shing bzhin du snying po med** (27a) pa’o ||
-
-**rmongs pa’i grong khyer mi bzad pa ||**
-
-**’gro ba sgyu ma bzhin du snang ||** (27cd)
+## C. Yuktiṣaṣṭikāvṛtti, fragment formerly in the Cultural Palace of Nationalities (verses 30–34)
 
 ***sarvam astîti vaktavyam ādau tattvagaveṣiṇām |***  
 ***paścād avagatārthasya niḥsaṅgasya viviktatā || 30***
@@ -105,10 +93,6 @@ __vivi*ktārtham ajānānāḥ* śrutimātrāvalambinaḥ__ |
 
 laukika eva hi paramārthe sthitvā saṃvṛddhāviparītavyavadānapakṣasya pratyātmādhigataśūnyatātattvasya puṇyāpuṇyayor akaraṇaṃ nyāyyaṃ |
 
-rang gi tshang bor nas ’phur ba bzhin du brlag par ’gyur te |
-
-’di ltar so so rang gis rtogs pa dang bral ba’i phyir |
-
 ye tu pratyātmam anavetya śūnyatāṃ śūnyatāśabdaśravaṇamātraṃ *kṛtakṛtyānā*ṃ caritam anukurvāṇāḥ pravartante ’kuśala eva karmaṇi na kuśale | niyataṃ te labdhapakṣāṇāṃ pakṣiṇāṃ pravṛttim anurodhyamānā ajātapakṣā iva śāvakā vyasanaikaniṣṭhā bhavanti | na hy udakaśruti*mātraṃ pipāsām a*pahanti | na câpy annaśrutimātraṃ jighatsāṃ | tannikāyasevayā tu te hanyetāṃ | tadvad etad iti matvâha
 
 **hatās te puruṣādhamā** iti |
@@ -126,12 +110,6 @@ __tatsvabhāvaparijñān*am anutpādaś ca deśitaḥ* ||__ (32cd)
 gatyādayo hi pratītyasamutpannatvāt svabhāvānutpannās **tatsvabhāvaparijñānaṃ** mārgaḥ | mārgajñānalabhyo gatyādīnām **anutpādaś ca deśitaḥ** ||
 
 tad evam ubhayātmikāyāṃ deśanāyāṃ vyavasthitāyāṃ kā khalv atra deśanā kāryānurodhapravṛttā kā nu khalv arthānurodhapravṛttêti | atra vicāre niścīyate |
-
-**skyes bu tha shal de dag brlag go**
-
-**de yi rang bzhin yongs shes dang ||**
-
-**skye ba med pa dag kyang bstan || (32cd)**
 
 **_mamêty aham iti_ proktaṃ yathā kāryavaśāj jinaiḥ |**  
 **tathā kāryavaśāt proktāḥ skandhāyatanadhātavaḥ || (33)**

@@ -39,5 +39,6 @@ It needs Python 3 and no other package; `scripts/readable.py` holds the rules sh
 repositories and `scripts/layout.py` the steps shared by this script and its siblings. The script converts the files that are still in the as-printed layout (front matter `plain: true`) and
 leaves the others as they are, so a second run changes nothing. Verse keeps its lines; the manuscript folio and line
 references, and the line-break sign ▾ of the *Yuktiṣaṣṭikāvṛtti* fragments, are removed. The comparison in
-`comparison/` is not touched. To run it again after changing a rule, restore the as-printed files first
+`comparison/` is not touched. Corrections found by checking the files against the books are kept in `data/corrections.tsv` and applied during the
+conversion. To run it again after changing a rule or the table, restore the as-printed files first
 (`git checkout acfb7f5 -- texts`).

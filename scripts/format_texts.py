@@ -4,11 +4,15 @@
 Files still in the as-printed layout (front matter "plain: true") are converted in place; converted
 files are left as they are. Verse keeps its lines (two trailing spaces); manuscript folio and line
 references are removed, and a word they interrupt is joined.
+
+data/corrections.tsv holds the corrections to the as-printed files found by checking them against the
+books ("old" replaced by "new"); they are applied before the conversion.
 """
 
 from __future__ import annotations
 
 import re
+from pathlib import Path
 
 import layout
 import readable
@@ -35,8 +39,25 @@ SPECS = {
 }
 
 
+def correct(name: str, body: str) -> str:
+    table = Path(__file__).resolve().parent.parent / "data" / "corrections.tsv"
+
+    def unescape(text):
+        return re.sub(r"\\([\\n])", lambda m: "\n" if m[1] == "n" else "\\", text)
+
+    for row in table.read_text(encoding="utf-8").split("\n")[1:]:
+        if not row or row.split("\t")[0] != name:
+            continue
+        _, old, new = map(unescape, row.split("\t"))
+        if body.count(old) != 1:
+            raise SystemExit(f"{name}: data/corrections.tsv: {old!r} found {body.count(old)} times")
+        body = body.replace(old, new)
+    return body
+
+
 def convert(path, front, body, log) -> str:
     markup, references, rewordings = SPECS[path.stem]
+    body = correct(path.stem, body)
     body = body.strip("\n").replace("\\*", STAR)
     title_line, body = body.split("\n", 1)
     state: dict = {}

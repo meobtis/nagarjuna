@@ -24,9 +24,9 @@ nirvāṇaṃ ca bhavaś caîva dvayam etan na vidyate |
 parijñānaṃ bhavasyaîva nirvāṇam iti kathyate || 6
 
 avidyāpratyayotpanne samyagjñānāvalokite |  
-utpādo vā nirodho vā na kaścid upalabhyate ||
+utpādo vā nirodho vā na kaścid upalabhyate || 10
 
-dṛṣṭe dharme ca nirvāṇaṃ kṛtakṛtyaṃ tad eva ca | 11ab (10)
+dṛṣṭe dharme ca nirvāṇaṃ kṛtakṛtyaṃ tad eva ca | 11ab
 
 tat tat prāpya yad utpannaṃ nôtpannaṃ tat svabhāvataḥ |  
 yat svabhāvena nôtpannam utpannaṃ nāma tat katham || 19
