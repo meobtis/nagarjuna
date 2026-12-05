@@ -21,6 +21,7 @@ from layout import BOLD, ITALIC, STAR, plain
 HEADING = re.compile(r"^(#{2,6})\s+(.*)$")
 # paragraphs of the fragments that break off in mid-sentence, where the printed page turns
 RUNS_ON = re.compile(r"(?:’kuśala|na câpy)$")
+APPARATUS = re.compile(r"⁽… ?| ?…⁾")
 
 # file name -> (source markup, references removed from the text, rewordings of "conventions")
 SPECS = {
@@ -31,7 +32,8 @@ SPECS = {
         (("; (2a2) folio and line of Ms. A", ""),)),
     "vigrahavyavartani-yonezawa-2008": (
         (("**", BOLD),), (r"\[\d[ab]\d\]",),
-        (("[1b3] folio and line of the manuscript; ", ""),)),
+        (("[1b3] folio and line of the manuscript; ", ""),
+         ("⁽ ⁾ passages written above the line; ", "˪ virāma; "))),
     "yuktisastikavrtti-fragments-li-ye-2014": (
         (("**", BOLD), ("*", ITALIC)),
         (r"\([BC][rv]\d\)", r"\(P\d+[ab]\d, D\d+[ab]\d\)", r"▾"),
@@ -57,6 +59,8 @@ def correct(name: str, body: str) -> str:
 
 def convert(path, front, body, log) -> str:
     markup, references, rewordings = SPECS[path.stem]
+    if path.stem == "vigrahavyavartani-yonezawa-2008":  # (···n) brackets the words a footnote of the apparatus is on
+        body = APPARATUS.sub("", body)
     body = correct(path.stem, body)
     body = body.strip("\n").replace("\\*", STAR)
     title_line, body = body.split("\n", 1)
