@@ -17,6 +17,7 @@ parallels:
     title: 寶行王正論
     url: https://cbetaonline.dila.edu.tw/en/T1656_001
 intro_updated: 2026-12-30
+category: sastra/lekha
 ---
 
 # Ratnāvalī

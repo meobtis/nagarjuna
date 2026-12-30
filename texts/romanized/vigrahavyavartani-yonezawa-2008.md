@@ -17,6 +17,7 @@ parallels:
     title: 迴諍論 (Huizheng lun)
     url: https://cbetaonline.dila.edu.tw/en/T1631_001
 intro_updated: 2026-12-30
+category: sastra/madhyamaka
 ---
 
 # Vigrahavyāvartanī

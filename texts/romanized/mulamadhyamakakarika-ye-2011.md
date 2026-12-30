@@ -24,6 +24,7 @@ parallels:
     title: 大乘中觀釋論
     url: https://cbetaonline.dila.edu.tw/en/T1567_001
 intro_updated: 2026-12-30
+category: sastra/madhyamaka
 ---
 
 # Mūlamadhyamakakārikā

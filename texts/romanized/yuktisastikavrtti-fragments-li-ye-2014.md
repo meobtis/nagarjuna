@@ -11,6 +11,7 @@ conventions: Italics are the editors’ reconstructions; ‹ › letters omitted
 english_title: Commentary on the Sixty Verses on Reasoning
 summary: Candrakīrti's prose commentary on Nāgārjuna's Yuktiṣaṣṭikākārikā; the surviving Sanskrit fragments cover the opening homage and prose introduction together with the commentary on verses 25–27 and 30–34.
 intro_updated: 2026-12-30
+category: sastra/madhyamaka
 ---
 
 # Yuktiṣaṣṭikāvṛtti: Sanskrit fragments
